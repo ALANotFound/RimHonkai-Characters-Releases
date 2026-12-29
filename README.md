@@ -1,9 +1,9 @@
-# 边缘崩坏群像
+# 边缘崩坏群像 · RimHonkai Characters
 
 <!-- release-info:start -->
-RimWorld 1.6 / 1.7 · Beta v0.1.13 · 需要群像外观框架 v0.1.13 或更新版本
+RimWorld 1.6 / 1.7 · Beta v0.1.14 · 需要群像外观框架 v0.1.14 或更新版本
 
-[下载 v0.1.13 ZIP](https://github.com/ALANotFound/RimHonkai-Characters-Releases/releases/download/v0.1.13/RimHonkai-Characters_0.1.13.zip) · [本版更新说明](https://github.com/ALANotFound/RimHonkai-Characters-Releases/releases/tag/v0.1.13) · [历史版本](https://github.com/ALANotFound/RimHonkai-Characters-Releases/releases) · [Steam 创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3838570783)
+[下载 v0.1.14 ZIP](https://github.com/ALANotFound/RimHonkai-Characters-Releases/releases/download/v0.1.14/RimHonkai-Characters_0.1.14.zip) · [本版更新说明](https://github.com/ALANotFound/RimHonkai-Characters-Releases/releases/tag/v0.1.14) · [历史版本](https://github.com/ALANotFound/RimHonkai-Characters-Releases/releases) · [Steam 创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3838570783)
 <!-- release-info:end -->
 
 下载 ZIP，解压后将 `RimHonkai-Characters` 文件夹放入游戏的 Mods 目录。请同时安装[群像外观框架](https://github.com/ALANotFound/Ensemble-Appearance-Releases)、Harmony 和 HAR。更新后重启游戏，并提前备份存档。

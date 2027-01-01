@@ -2,13 +2,13 @@
 
 <!-- release-info:start -->
 
-**边缘崩坏群像 v0.1.15** · RimWorld 1.6 / 1.7 · Beta
+**边缘崩坏群像 v0.1.16** · RimWorld 1.6 / 1.7 · Beta
 
 提供崩坏角色专属外观、公共发型、服饰和配件。
 
-**本 ZIP 只包含「边缘崩坏群像」一个 Mod。** 需要群像外观框架 v0.1.15 或更新版本，另需 Harmony 和 HAR。边缘崩坏本体可选，联用时请安装本体 v0.4.18 或更新版本。
+**本 ZIP 只包含「边缘崩坏群像」一个 Mod。** 需要群像外观框架 v0.1.16 或更新版本，另需 Harmony 和 HAR。边缘崩坏本体可选，联用时请安装本体 v0.4.18 或更新版本。
 
-**[下载 RimHonkai-Characters_0.1.15.zip](https://github.com/ALANotFound/RimHonkai-Characters-Releases/releases/download/v0.1.15/RimHonkai-Characters_0.1.15.zip)** · [Steam 创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3838570783)
+**[下载 RimHonkai-Characters_0.1.16.zip](https://github.com/ALANotFound/RimHonkai-Characters-Releases/releases/download/v0.1.16/RimHonkai-Characters_0.1.16.zip)** · [Steam 创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3838570783)
 
 ### 边缘崩坏系列怎么选？
 
@@ -26,7 +26,7 @@
 2. 将解压出的 `RimHonkai-Characters` 文件夹放入游戏的 `Mods` 目录，确认路径为 `Mods/RimHonkai-Characters/About/About.xml`。
 3. 按上表启用并排序，重启游戏。
 
-[本版更新说明](https://github.com/ALANotFound/RimHonkai-Characters-Releases/releases/tag/v0.1.15) · [历史版本](https://github.com/ALANotFound/RimHonkai-Characters-Releases/releases)
+[本版更新说明](https://github.com/ALANotFound/RimHonkai-Characters-Releases/releases/tag/v0.1.16) · [历史版本](https://github.com/ALANotFound/RimHonkai-Characters-Releases/releases)
 
 <!-- release-info:end -->
 
